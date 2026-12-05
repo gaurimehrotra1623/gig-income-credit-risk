@@ -338,7 +338,7 @@ def tab_findings():
         "- The loan, the lender's margin and loss, and the simulated seasonality are my assumptions.\n"
         "- Treat the results as evidence about how these methods behave, not as claims about real borrowers."
     )
-    st.markdown(f"[Code and full write-up on GitHub]({GITHUB_URL})")
+    st.markdown(f"[Code and full write-up on GitHub]({https://github.com/gaurimehrotra1623/gig-income-credit-risk})")
 
 
 # ------------------------------------------------------------------ page
