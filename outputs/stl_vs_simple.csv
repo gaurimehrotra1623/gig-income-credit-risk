@@ -1,0 +1,41 @@
+window,trend,features,learner,auc,sd
+104,linear,Baseline,Logistic regression,0.7192614662545015,0.025562942075763193
+104,linear,Baseline,Gradient boosting,0.7154382144920085,0.021261111544021098
+104,linear,+ cash-flow,Logistic regression,0.736548383394058,0.017752480026749166
+104,linear,+ cash-flow,Gradient boosting,0.7548975221686915,0.02014274773713306
+104,linear,+ cash-flow + straight-line slope,Logistic regression,0.9117921861048692,0.008752998452468802
+104,linear,+ cash-flow + straight-line slope,Gradient boosting,0.9183043073434385,0.005695598978882982
+104,linear,+ cash-flow + year-on-year change,Logistic regression,0.9119204241302847,0.009465163741969757
+104,linear,+ cash-flow + year-on-year change,Gradient boosting,0.9162920546584404,0.00446801988136959
+104,linear,+ cash-flow + STL,Logistic regression,0.911341043711095,0.010088844961381013
+104,linear,+ cash-flow + STL,Gradient boosting,0.9159109158192736,0.0052615972844217655
+104,bending,Baseline,Logistic regression,0.6628851738968693,0.023913245524415316
+104,bending,Baseline,Gradient boosting,0.6683127641846632,0.041406564660392046
+104,bending,+ cash-flow,Logistic regression,0.6967081573915144,0.03155491196846758
+104,bending,+ cash-flow,Gradient boosting,0.706834601637265,0.03290085481719824
+104,bending,+ cash-flow + straight-line slope,Logistic regression,0.8186803395486754,0.03188094388276596
+104,bending,+ cash-flow + straight-line slope,Gradient boosting,0.821452051367397,0.03120251343698473
+104,bending,+ cash-flow + year-on-year change,Logistic regression,0.8206705607730781,0.028749266494024112
+104,bending,+ cash-flow + year-on-year change,Gradient boosting,0.8226947346895267,0.027808462768568794
+104,bending,+ cash-flow + STL,Logistic regression,0.8211182263759357,0.03450656771169576
+104,bending,+ cash-flow + STL,Gradient boosting,0.819577178360951,0.028677535960615175
+130,linear,Baseline,Logistic regression,0.7375596230518304,0.02775617069675232
+130,linear,Baseline,Gradient boosting,0.734472684802642,0.034605766044519114
+130,linear,+ cash-flow,Logistic regression,0.757507895366245,0.02626312695350863
+130,linear,+ cash-flow,Gradient boosting,0.7724717901373414,0.030413231527434168
+130,linear,+ cash-flow + straight-line slope,Logistic regression,0.9534830352216351,0.009835806168822818
+130,linear,+ cash-flow + straight-line slope,Gradient boosting,0.9573174350571276,0.008462628954409055
+130,linear,+ cash-flow + year-on-year change,Logistic regression,0.9484541101706053,0.009480040904375563
+130,linear,+ cash-flow + year-on-year change,Gradient boosting,0.9495604885165196,0.007657499321490066
+130,linear,+ cash-flow + STL,Logistic regression,0.9406571723888859,0.009122992824096844
+130,linear,+ cash-flow + STL,Gradient boosting,0.9416440660407766,0.010193885128616256
+130,bending,Baseline,Logistic regression,0.6642436635619027,0.03451807608718538
+130,bending,Baseline,Gradient boosting,0.6360909692910709,0.026308953400790903
+130,bending,+ cash-flow,Logistic regression,0.6688456583455178,0.03270995488656462
+130,bending,+ cash-flow,Gradient boosting,0.6618004880377524,0.020056052292513
+130,bending,+ cash-flow + straight-line slope,Logistic regression,0.8792613926634113,0.012252880807335527
+130,bending,+ cash-flow + straight-line slope,Gradient boosting,0.8815149546827408,0.018347653215652272
+130,bending,+ cash-flow + year-on-year change,Logistic regression,0.8874052154653758,0.01891086737295694
+130,bending,+ cash-flow + year-on-year change,Gradient boosting,0.8904865318388164,0.022228624462483106
+130,bending,+ cash-flow + STL,Logistic regression,0.8760406975986783,0.01621217940528428
+130,bending,+ cash-flow + STL,Gradient boosting,0.8770218685597688,0.02072811046168734
